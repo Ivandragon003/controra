@@ -27,12 +27,10 @@ nav.addEventListener('click', (e) => e.target.closest('a') && chiudiNav());
 addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('aperta')) { chiudiNav(); apri.focus(); } });
 
 /* ---------- la luce segue l'ora ---------- */
-const passo = (a, b, v) => { const t = Math.min(1, Math.max(0, (v - a) / (b - a))); return t * t * (3 - 2 * t); };
 const foto = { controra: $('[data-luce=controra]'), sera: $('[data-luce=sera]') };
 const cursore = $('#ora');
 function luce(h, conPiatto = true) {
-  foto.controra.style.opacity = passo(13.75, 16, h);
-  foto.sera.style.opacity = passo(18, 20.25, h);
+  foto.controra.style.opacity = h >= 15 ? 1 : 0; foto.sera.style.opacity = h >= 19 ? 1 : 0; // la dissolvenza la fa il CSS
   const m = momentoDi(Math.min(h, 23.9));
   $('#ora-testo').textContent = `Ore ${hhmm(h)}`; $('#ora-nome').textContent = m;
   cursore.setAttribute('aria-valuetext', `${hhmm(h)}, ${m}`);
@@ -46,7 +44,7 @@ function vaiAllora(h, da = 12, ms = 2200) {
   const t0 = performance.now();
   const giro = (t) => {
     const k = Math.min(1, (t - t0) / ms), v = da + (h - da) * (1 - (1 - k) ** 3);
-    cursore.value = v; luce(k < 1 ? Math.round(v * 4) / 4 : h); foto.controra.style.opacity = passo(13.75, 16, v); foto.sera.style.opacity = passo(18, 20.25, v);
+    cursore.value = v; luce(k < 1 ? Math.round(v * 4) / 4 : h);
     if (k < 1) animazione = requestAnimationFrame(giro);
   };
   animazione = requestAnimationFrame(giro);
