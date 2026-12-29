@@ -62,7 +62,7 @@ function menu() {
   const del = PIATTI.filter((p) => p.q.includes(m)), ok = del.filter((p) => filtri.every((f) => p.t.includes(f)));
   const gruppi = Map.groupBy ? Map.groupBy(ok, (p) => p.g) : ok.reduce((g, p) => g.set(p.g, [...(g.get(p.g) || []), p]), new Map());
   $('#piatti').replaceChildren(...[...gruppi].map(([g, lista]) => el('section', { className: 'gruppo' }, el('h3', { textContent: g }),
-    el('ul', {}, ...lista.map((p) => el('li', {}, el('div', { className: 'riga' }, el('strong', { textContent: p.n }), el('span', { className: 'prezzo', textContent: `${p.p} €` })), el('p', { textContent: p.d }), el('small', { textContent: `Allergeni: ${p.a}` })))))));
+    el('ul', {}, ...lista.map((p) => el('li', { className: p.f ? 'con-foto' : '' }, ...(p.f ? [el('img', { src: `foto/${p.f}-m.webp`, alt: '', width: 160, height: 120, loading: 'lazy' })] : []), el('div', { className: 'riga' }, el('strong', { textContent: p.n }), el('span', { className: 'prezzo', textContent: `${p.p} €` })), el('p', { textContent: p.d }), el('small', { textContent: `Allergeni: ${p.a}` })))))));
   $('#menu-conto').textContent = filtri.length ? `${ok.length} ${ok.length === 1 ? 'piatto' : 'piatti'} su ${del.length}` : `${del.length} piatti`;
   if (!ok.length) $('#piatti').append(el('p', { className: 'vuoto', textContent: 'Nessun piatto con questi filtri. Togline uno.' }));
 }
@@ -97,8 +97,14 @@ for (const t of TAVOLI) {
   const r = el('input', { type: 'radio', name: 'tavolo', value: t.id });
   const l = el('label', { className: `tavolo posti-${t.posti}` }, r, el('span', { textContent: t.id }), el('span', { className: 'nascosto', textContent: `, ${t.posti} posti, ${t.dove}` }));
   l.style.left = `${t.x}%`; l.style.top = `${t.y}%`; sala.append(l);
-  r.addEventListener('change', () => { tavolo = t; sala.classList.remove('manca'); info(); });
+  r.addEventListener('change', () => { tavolo = t; sala.classList.remove('manca'); vista(t); info(); });
 }
+const viste = [$('#vista-a'), $('#vista-b')]; let davanti = 0;
+function vista(t) {
+  $('#vista-t').textContent = `Tavolo ${t.id}: ${t.dove}`; const src = `foto/${t.vista}-m.webp`; if (viste[davanti].getAttribute('src') === src) return;
+  const nuova = viste[1 - davanti]; nuova.src = src; nuova.hidden = false; nuova.decode().catch(() => {}).then(() => { nuova.classList.add('su'); viste[davanti].classList.remove('su'); davanti = 1 - davanti; });
+}
+viste[0].classList.add('su');
 // occupazione finta ma stabile: stesso giorno e stessa ora danno sempre gli stessi tavoli
 const occupato = (t) => { let h = 2166136261; for (const c of `${data.value}${orario.value}${t.id}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619); h ^= h >>> 13; return ((h >>> 0) % 100) < (momentoDi(parseFloat(orario.value) || 12) === 'controra' ? 18 : 42); };
 function orari() {

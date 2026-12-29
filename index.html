@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Controra, trattoria a Napoli</title>
 <meta name="description" content="Trattoria napoletana con la cucina aperta da mezzogiorno a mezzanotte, senza pausa. Sito dimostrativo: il ristorante è inventato.">
-<meta name="theme-color" content="#0a1f5c">
+<meta name="theme-color" content="#14302a">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Controra, trattoria a Napoli">
 <meta property="og:description" content="La cucina resta aperta anche nel pomeriggio. Sito dimostrativo.">
-<meta property="og:image" content="img/controra-wide-1200.webp">
+<meta property="og:image" content="foto/ingresso-m.webp">
 <link rel="icon" href="img/icona.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
@@ -31,10 +31,10 @@
 
 <main>
 <section class="apertura" id="inizio" aria-labelledby="titolo">
-  <div class="luci" role="img" aria-label="Una tavola di riggiole blu con spaghetti al pomodoro, taralli, limoni e un bicchiere di vino">
-    <picture data-luce="pranzo"><source media="(max-width: 760px)" srcset="img/pranzo-tall.webp"><img src="img/pranzo-wide.webp" srcset="img/pranzo-wide-1200.webp 1200w, img/pranzo-wide.webp 1920w" sizes="100vw" alt="" width="1920" height="1080"></picture>
-    <picture data-luce="controra"><source media="(max-width: 760px)" srcset="img/controra-tall.webp"><img src="img/controra-wide.webp" srcset="img/controra-wide-1200.webp 1200w, img/controra-wide.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" fetchpriority="high"></picture>
-    <picture data-luce="sera"><source media="(max-width: 760px)" srcset="img/sera-tall.webp"><img src="img/sera-wide.webp" srcset="img/sera-wide-1200.webp 1200w, img/sera-wide.webp 1920w" sizes="100vw" alt="" width="1920" height="1080"></picture>
+  <div class="luci" role="img" aria-label="La trattoria: la sala dei vini a pranzo, i tavoli fuori nel pomeriggio, un tavolo con la lampada la sera">
+    <picture data-luce="pranzo"><source media="(max-width: 760px)" srcset="foto/cantina-tel.webp"><img src="foto/cantina.webp" srcset="foto/cantina-m.webp 1000w, foto/cantina.webp 1920w" sizes="100vw" alt="" width="1920" height="1280"></picture>
+    <picture data-luce="controra"><source media="(max-width: 760px)" srcset="foto/ingresso-tel.webp"><img src="foto/ingresso.webp" srcset="foto/ingresso-m.webp 1000w, foto/ingresso.webp 1920w" sizes="100vw" alt="" width="1920" height="1280" fetchpriority="high"></picture>
+    <picture data-luce="sera"><source media="(max-width: 760px)" srcset="foto/lampada-tel.webp"><img src="foto/lampada.webp" srcset="foto/lampada-m.webp 1000w, foto/lampada.webp 1920w" sizes="100vw" alt="" width="1920" height="1280"></picture>
   </div>
   <div class="apertura-testo">
     <h1 id="titolo">Quando Napoli chiude, noi apparecchiamo</h1>
@@ -45,7 +45,7 @@
     <label for="ora"><span id="ora-testo">Ore 16:30</span> <span id="ora-nome">controra</span></label>
     <input id="ora" type="range" min="12" max="24" step="0.25" value="16.5" aria-describedby="ora-piatto">
     <div class="tacche" aria-hidden="true"><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span></div>
-    <p id="ora-piatto">Trascina per cambiare l’ora sulla tavola.</p>
+    <p id="ora-piatto">Trascina per vedere la trattoria a un’altra ora.</p>
   </div>
 </section>
 
@@ -56,16 +56,22 @@
     <a class="testuale" href="#menu" data-vai="controra">Guarda i piatti della controra</a>
   </div>
   <figure class="serranda">
-    <img src="img/taralli.webp" alt="Taralli intrecciati con le mandorle sulle riggiole blu" width="1200" height="900" loading="lazy">
+    <img src="foto/alici.webp" srcset="foto/alici-m.webp 800w, foto/alici.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Alici fritte e anelli di cipolla nei piatti da portata" width="1600" height="2133" loading="lazy">
     <div class="stecche" aria-hidden="true"></div>
   </figure>
 </section>
 
+<section class="posto" aria-labelledby="posto-t">
+  <figure class="posto-g"><img src="foto/cantina.webp" srcset="foto/cantina-m.webp 1000w, foto/cantina.webp 1920w" sizes="(max-width: 760px) 100vw, 64vw" alt="La sala dei vini, con la parete di bottiglie e le tovaglie bianche" width="1920" height="1281" loading="lazy"><figcaption>La sala dei vini</figcaption></figure>
+  <div class="posto-testo"><h2 id="posto-t">Due sale, un cortile e trentadue posti</h2><p>Tovaglie bianche, sedie di legno, niente musica alta. D’estate si mangia fuori, sotto l’arco.</p><a class="testuale" href="#prenota">Guarda i tavoli</a></div>
+  <figure class="posto-p"><img src="foto/tavolo.webp" srcset="foto/tavolo-m.webp 1000w, foto/tavolo.webp 1920w" sizes="(max-width: 760px) 100vw, 36vw" alt="Un tavolo apparecchiato con i ciclamini" width="1920" height="1280" loading="lazy"><figcaption>Apparecchiato per due</figcaption></figure>
+</section>
+
 <section class="piatto" aria-labelledby="piatto-t">
-  <img src="img/spaghetti.webp" alt="Spaghetti al pomodorino visti da vicino, con basilico" width="1600" height="1100" loading="lazy">
+  <img src="foto/burrata.webp" srcset="foto/burrata-m.webp 800w, foto/burrata.webp 1600w" sizes="100vw" alt="Spaghetti al pomodoro con una burrata intera e due foglie di basilico" width="1600" height="1205" loading="lazy">
   <div class="piatto-testo">
-    <h2 id="piatto-t">Spaghetti al pomodorino</h2>
-    <p>Aglio, olio, pomodorini del piennolo schiacciati in padella, basilico a fuoco spento. Li trovi in carta a tutte le ore, <strong>11&nbsp;€</strong>.</p>
+    <h2 id="piatto-t">Spaghetti, pomodoro e burrata</h2>
+    <p>La burrata va sopra intera, fredda: la rompi tu con la forchetta. In carta a tutte le ore, <strong>14&nbsp;€</strong>.</p>
   </div>
 </section>
 
@@ -96,13 +102,13 @@
   <div class="cal-scorri" tabindex="0" role="region" aria-label="Calendario delle stagioni">
     <table class="cal" id="cal"><caption>Calendario indicativo dei mesi di raccolta in Campania</caption></table>
   </div>
-  <img class="limoni" src="img/limoni.webp" alt="Limoni interi e tagliati su un piattino" width="1200" height="900" loading="lazy">
+  <img class="limoni" src="foto/mercato.webp" srcset="foto/mercato-m.webp 800w, foto/mercato.webp 1600w" sizes="(max-width: 1000px) 100vw, 36vw" alt="Un carretto di frutta, aglio e peperoncini sulla costa" width="1600" height="1067" loading="lazy">
 </section>
 
 <section class="prenota" id="prenota" aria-labelledby="pren-t">
   <div class="prenota-testa">
     <h2 id="pren-t">Scegli il tavolo, non solo l’ora</h2>
-    <p>Indica quanti siete e quando. Sulla pianta i tavoli bianchi sono liberi, quelli tratteggiati sono occupati o troppo piccoli.</p>
+    <p>Tocca un tavolo e guarda dove ti siedi. Quelli bianchi sono liberi, quelli tratteggiati occupati o troppo piccoli.</p>
   </div>
   <form id="modulo" novalidate>
     <div class="quando">
@@ -122,12 +128,13 @@
           <path d="M6 470V570" class="porta"/>
           <rect x="250" y="500" width="330" height="114" class="cucina"/>
         </svg>
-        <span class="zona" style="left:41.5%;top:90%">Cucina a vista</span>
+        <span class="zona" style="left:41.5%;top:90%">Vini</span>
         <span class="zona" style="left:83%;top:7%">Cortile</span>
         <span class="zona" style="left:21%;top:7%">Sul vicolo</span>
         <span class="zona zona-porta" style="left:7%;top:84%">Ingresso</span>
       </div>
     </fieldset>
+    <figure class="vista"><img id="vista-a" src="foto/sala-m.webp" alt="" width="1000" height="667" loading="lazy"><img id="vista-b" alt="" width="1000" height="667" hidden><figcaption id="vista-t">La sala d’ingresso</figcaption></figure>
     <div class="esito">
       <p id="tavolo-info" aria-live="polite"></p>
       <div class="campo"><label for="nome">Nome</label><input id="nome" type="text" autocomplete="off" required aria-describedby="nome-err"><span class="errore" id="nome-err"></span></div>
@@ -168,20 +175,13 @@
     <table class="orari" id="orari"><caption>Orari di apertura</caption></table>
     <p>Telefono <span class="finto">081 000 0000</span></p>
   </div>
-  <svg class="mappa" viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mappa di fantasia: il ristorante è a metà del vico, tra la piazzetta e la fermata della metro">
-    <rect width="640" height="520" class="m-isolati"/>
-    <g class="m-strade"><path d="M-20 420 660 300"/><path d="M-20 130 660 40"/><path d="M110 -20 180 540" /><path d="M330 -20 400 540" /><path d="M540 -20 610 540"/><path d="M-20 280 660 170" class="m-nostra"/></g>
-    <circle cx="148" cy="256" r="42" class="m-piazza"/>
-    <g class="m-testi"><text transform="translate(338 228) rotate(-9.2)">Vico della Controra</text><text x="200" y="300">Piazzetta</text><text transform="translate(212 400) rotate(-10)">Via dei Limoni</text><text x="470" y="372">Metro</text></g>
-    <rect x="444" y="354" width="20" height="20" class="m-metro"/>
-    <g class="m-segno"><path d="M292 226c-26-32-38-50-38-68a38 38 0 0 1 76 0c0 18-12 36-38 68Z"/><circle cx="292" cy="158" r="13"/></g>
-  </svg>
+  <img class="vicolo" src="foto/vicolo.webp" srcset="foto/vicolo-m.webp 800w, foto/vicolo.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Un vicolo dei Quartieri con i palazzi arancioni e i balconi" width="1600" height="2400" loading="lazy">
 </section>
 </main>
 
 <footer>
   <p class="piede-nome">Controra</p>
-  <p>Sito dimostrativo. Ristorante, indirizzo, prezzi e recapiti sono inventati. Le immagini sono scene 3D fatte con Blender.</p>
+  <p>Sito dimostrativo. Ristorante, indirizzo, prezzi e recapiti sono inventati. Foto vere da <a href="https://www.pexels.com/">Pexels</a>, con i <a href="CREDITI.md">crediti</a>.</p>
   <a class="testuale" href="#inizio">Torna all’inizio</a>
 </footer>
 <script type="module" src="js/main.js"></script>
