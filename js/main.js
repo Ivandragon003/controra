@@ -21,3 +21,9 @@ f.addEventListener('submit', (e) => {
   f.hidden = true; fatto.hidden = false; fatto.focus();
 });
 $('#cambia').addEventListener('click', () => { fatto.hidden = true; f.hidden = false; data.focus(); });
+
+const v = $('.apertura video'), stop = $('#ferma'); let fermo = matchMedia('(prefers-reduced-motion: reduce)').matches; const agg = () => { stop.textContent = fermo ? 'Avvia il video' : 'Ferma il video'; fermo ? v.pause() : v.play().catch(() => {}); };
+stop.addEventListener('click', () => { fermo = !fermo; agg(); }); if (fermo) agg();
+new IntersectionObserver(([e]) => { if (!fermo) e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }).observe(v);
+
+const testa = $('.testata'), piena = () => testa.classList.toggle('piena', scrollY > innerHeight * .75); addEventListener('scroll', piena, { passive: true }); piena();

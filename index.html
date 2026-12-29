@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Controra, trattoria a Napoli</title>
 <meta name="description" content="Cucina napoletana ai Quartieri Spagnoli, a pranzo e a cena.">
-<meta name="theme-color" content="#14302a">
+<meta name="theme-color" content="#10201b">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Controra, trattoria a Napoli">
 <meta property="og:description" content="Cucina napoletana ai Quartieri Spagnoli, a pranzo e a cena.">
-<meta property="og:image" content="foto/ingresso-m.webp">
+<meta property="og:image" content="foto/burrata-m.webp">
 <link rel="icon" href="img/icona.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("gs")</script>
+<link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
 <a class="salta" href="#menu">Vai al menu</a>
@@ -23,43 +24,47 @@
 </header>
 <main>
 <section class="apertura" id="inizio" aria-labelledby="titolo">
-  <picture><source media="(max-width: 760px)" srcset="foto/ingresso-tel.webp"><img src="foto/ingresso.webp" srcset="foto/ingresso-m.webp 1000w, foto/ingresso.webp 1920w" sizes="100vw" alt="L’ingresso della trattoria, con i tavoli apparecchiati sotto l’arco" width="1920" height="1280" fetchpriority="high"></picture>
-  <div><h1 id="titolo">A tavola come a casa, a Napoli</h1><p>Trattoria di famiglia ai Quartieri Spagnoli.</p><div class="azioni"><a class="bottone" href="#prenota">Prenota un tavolo</a><a class="bottone chiaro" href="#menu">Guarda il menu</a></div></div>
+  <div class="quadro"><video autoplay muted loop playsinline poster="foto/cucina-poster.webp" aria-hidden="true"><source src="video/cucina.mp4" type="video/mp4"></video></div>
+  <div class="sopra"><h1 id="titolo">Controra</h1><div class="riga"><p>Cucina napoletana<br>ai Quartieri Spagnoli</p><a class="bottone" href="#prenota">Prenota un tavolo</a></div></div>
+  <button class="ferma" type="button" id="ferma">Ferma il video</button>
 </section>
 
-<section class="piatti" id="piatti" aria-labelledby="t-piatti">
-  <h2 id="t-piatti">Quello che ordinano tutti</h2>
-  <div class="mosaico">
-<figure class="grande"><img src="foto/burrata.webp" srcset="foto/burrata-m.webp 800w, foto/burrata.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Spaghetti al pomodoro con una burrata intera e basilico" width="1600" height="1205" loading="lazy"><figcaption>Spaghetti, pomodoro e burrata</figcaption></figure>
-<figure class="alta"><img src="foto/alici.webp" srcset="foto/alici-m.webp 800w, foto/alici.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Alici fritte e anelli di cipolla nei piatti da portata" width="1600" height="2133" loading="lazy"><figcaption>Alici fritte e cipolla</figcaption></figure>
-<figure class=""><img src="foto/vongole.webp" srcset="foto/vongole-m.webp 800w, foto/vongole.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Spaghetti alle vongole in un piatto bianco" width="1600" height="1200" loading="lazy"><figcaption>Spaghetti alle vongole</figcaption></figure>
-<figure class=""><img src="foto/tiramisu.webp" srcset="foto/tiramisu-m.webp 800w, foto/tiramisu.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Una fetta alta di tiramisù con il cacao" width="1600" height="1280" loading="lazy"><figcaption>Tiramisù</figcaption></figure>
+<section class="frase"><p>Si cucina come si cucinava a casa di nonna Titina: poche cose, prese la mattina, e il tempo che ci vuole.</p></section>
+
+<section class="giro" id="piatti" aria-labelledby="t-piatti">
+  <div class="nastro">
+    <header><h2 id="t-piatti">I piatti per cui si torna</h2></header>
+    <article class="piatto"><img src="foto/burrata.webp" srcset="foto/burrata-m.webp 800w, foto/burrata.webp 1600w" sizes="(max-width: 819px) 86vw, 62vw" alt="Spaghetti, pomodoro e burrata" width="1600" height="1205" loading="lazy"><div><h3>Spaghetti, pomodoro e burrata</h3><p>La burrata arriva intera. La rompi tu.</p><p class="prezzo">14&nbsp;€</p></div></article>
+    <article class="piatto"><img src="foto/alici.webp" srcset="foto/alici-m.webp 800w, foto/alici.webp 1600w" sizes="(max-width: 819px) 86vw, 62vw" alt="Alici fritte e cipolla" width="1600" height="2133" loading="lazy"><div><h3>Alici fritte e cipolla</h3><p>Si mangiano con le mani, finché scottano.</p><p class="prezzo">10&nbsp;€</p></div></article>
+    <article class="piatto"><img src="foto/vongole.webp" srcset="foto/vongole-m.webp 800w, foto/vongole.webp 1600w" sizes="(max-width: 819px) 86vw, 62vw" alt="Spaghetti alle vongole" width="1600" height="1200" loading="lazy"><div><h3>Spaghetti alle vongole</h3><p>Aglio, olio, prezzemolo e basta.</p><p class="prezzo">16&nbsp;€</p></div></article>
+    <article class="piatto"><img src="foto/tiramisu.webp" srcset="foto/tiramisu-m.webp 800w, foto/tiramisu.webp 1600w" sizes="(max-width: 819px) 86vw, 62vw" alt="Tiramisù" width="1600" height="1280" loading="lazy"><div><h3>Tiramisù</h3><p>Una teglia al giorno. Quando finisce, finisce.</p><p class="prezzo">6&nbsp;€</p></div></article>
   </div>
 </section>
 
 <section class="storia" aria-labelledby="t-storia">
-  <img src="foto/cantina.webp" srcset="foto/cantina-m.webp 1000w, foto/cantina.webp 1920w" sizes="(max-width: 760px) 100vw, 58vw" alt="La sala con la parete di vini e le tovaglie bianche" width="1920" height="1281" loading="lazy">
-  <div><h2 id="t-storia">Nonna Titina cucinava, noi abbiamo aggiunto i vini</h2><p>La trattoria l’ha aperta lei nel 1968, con sei tavoli. Oggi in cucina c’è suo nipote Salvatore: le ricette sono le stesse, la cantina è cresciuta fino a duecento etichette, quasi tutte campane.</p></div>
+  <figure class="tenda"><img src="foto/cantina.webp" srcset="foto/cantina-m.webp 1000w, foto/cantina.webp 1920w" sizes="(max-width: 819px) 100vw, 58vw" alt="La sala con la parete di vini e le tovaglie bianche" width="1920" height="1281" loading="lazy"></figure>
+  <div><h2 id="t-storia">Sei tavoli nel 1968. Oggi sono dodici.</h2><p>In cucina adesso c’è Salvatore, il nipote. Le ricette sono rimaste quelle di Titina, la cantina invece è cresciuta: duecento vini, quasi tutti campani.</p></div>
 </section>
 
 <section class="menu" id="menu" aria-labelledby="t-menu">
   <h2 id="t-menu">Il menu</h2>
   <div class="voci">
-<section><h3>Antipasti</h3><ul><li><strong>Alici fritte e cipolla</strong><span>10&nbsp;€</span><p>Alici intere, anelli di cipolla, limone</p></li><li><strong>Caprese</strong><span>10&nbsp;€</span><p>Fiordilatte, pomodoro, basilico</p></li><li><strong>Frittatina di pasta</strong><span>5&nbsp;€</span><p>Bucatini, besciamella, piselli, provola</p></li><li><strong>Polpette al sugo</strong><span>8&nbsp;€</span><p>Tre pezzi, pane casereccio</p></li></ul></section>
-<section><h3>Primi</h3><ul><li><strong>Spaghetti, pomodoro e burrata</strong><span>14&nbsp;€</span><p>Burrata intera, basilico</p></li><li><strong>Spaghetti alle vongole</strong><span>16&nbsp;€</span><p>Aglio, olio, prezzemolo</p></li><li><strong>Spaghetti con le cozze</strong><span>13&nbsp;€</span><p>Pomodorini, prezzemolo</p></li><li><strong>Ziti alla genovese</strong><span>14&nbsp;€</span><p>Manzo e cipolle a fuoco lento</p></li></ul></section>
+<section><h3>Antipasti</h3><ul><li data-foto="alici"><strong>Alici fritte e cipolla</strong><span>10&nbsp;€</span><p>Alici intere, anelli di cipolla, limone</p></li><li data-foto="caprese"><strong>Caprese</strong><span>10&nbsp;€</span><p>Fiordilatte, pomodoro, basilico</p></li><li><strong>Frittatina di pasta</strong><span>5&nbsp;€</span><p>Bucatini, besciamella, piselli, provola</p></li><li><strong>Polpette al sugo</strong><span>8&nbsp;€</span><p>Tre pezzi, pane casereccio</p></li></ul></section>
+<section><h3>Primi</h3><ul><li data-foto="burrata"><strong>Spaghetti, pomodoro e burrata</strong><span>14&nbsp;€</span><p>Burrata intera, basilico</p></li><li data-foto="vongole"><strong>Spaghetti alle vongole</strong><span>16&nbsp;€</span><p>Aglio, olio, prezzemolo</p></li><li data-foto="cozze"><strong>Spaghetti con le cozze</strong><span>13&nbsp;€</span><p>Pomodorini, prezzemolo</p></li><li><strong>Ziti alla genovese</strong><span>14&nbsp;€</span><p>Manzo e cipolle a fuoco lento</p></li></ul></section>
 <section><h3>Secondi</h3><ul><li><strong>Baccalà alla napoletana</strong><span>17&nbsp;€</span><p>Olive, capperi, pomodorini</p></li><li><strong>Salsiccia e friarielli</strong><span>14&nbsp;€</span><p>Salsiccia a punta di coltello</p></li><li><strong>Parmigiana di melanzane</strong><span>12&nbsp;€</span><p>Fiordilatte, basilico</p></li></ul></section>
-<section><h3>Dolci</h3><ul><li><strong>Tiramisù</strong><span>6&nbsp;€</span><p>Fatto in casa</p></li><li><strong>Pastiera</strong><span>6&nbsp;€</span><p>Grano, ricotta, fiori d’arancio</p></li><li><strong>Sorbetto al limone</strong><span>5&nbsp;€</span><p>Limoni della costiera</p></li></ul></section>
+<section><h3>Dolci</h3><ul><li data-foto="tiramisu"><strong>Tiramisù</strong><span>6&nbsp;€</span><p>Fatto in casa</p></li><li><strong>Pastiera</strong><span>6&nbsp;€</span><p>Grano, ricotta, fiori d’arancio</p></li><li><strong>Sorbetto al limone</strong><span>5&nbsp;€</span><p>Limoni della costiera</p></li></ul></section>
   </div>
-  <p class="nota">Coperto 2 €. Per allergie e intolleranze chiedi al personale di sala.</p>
+  <p class="nota">Coperto 2&nbsp;€. Per allergie e intolleranze chiedi al personale di sala.</p>
+  <img class="segue" id="segue" src="foto/burrata-m.webp" loading="lazy" alt="" width="320" height="400" hidden>
 </section>
 
 <section class="locale" id="locale" aria-labelledby="t-locale">
-  <h2 id="t-locale">Vieni a sederti</h2>
-  <div class="foto"><img src="foto/lampada.webp" srcset="foto/lampada-m.webp 1000w, foto/lampada.webp 1920w" sizes="(max-width: 760px) 100vw, 62vw" alt="Un tavolo d’angolo la sera, con la lampada accesa" width="1920" height="1280" loading="lazy"><img src="foto/tavolo.webp" srcset="foto/tavolo-m.webp 1000w, foto/tavolo.webp 1920w" sizes="(max-width: 760px) 100vw, 38vw" alt="Un tavolo per due con i ciclamini" width="1920" height="1280" loading="lazy"></div>
+  <img src="foto/lampada.webp" srcset="foto/lampada-m.webp 1000w, foto/lampada.webp 1920w" sizes="100vw" alt="Un tavolo d’angolo la sera, con la lampada accesa" width="1920" height="1280" loading="lazy">
+  <h2 id="t-locale">Il tavolo d’angolo è il primo che va via</h2>
 </section>
 
 <section class="prenota" id="prenota" aria-labelledby="t-pren">
-  <div><h2 id="t-pren">Prenota un tavolo</h2><p>Per più di dieci persone chiamaci: 081&nbsp;000&nbsp;0000.</p></div>
+  <div><h2 id="t-pren">Ti teniamo un posto?</h2><p>Per più di dieci persone chiamaci:<br>081&nbsp;000&nbsp;0000</p></div>
   <div><form id="modulo" novalidate>
       <div class="campo"><label for="persone">Persone</label><select id="persone" name="persone"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
       <div class="campo"><label for="giorno">Giorno</label><input id="giorno" name="giorno" type="date" required aria-describedby="errore"></div>
@@ -74,10 +79,12 @@
 
 <section class="dove" id="dove" aria-labelledby="t-dove">
   <div><h2 id="t-dove">Dove siamo</h2><p>Vico della Controra 12<br>Quartieri Spagnoli, Napoli</p><p>081&nbsp;000&nbsp;0000</p><dl class="orari"><div><dt>Lunedì</dt><dd>chiuso</dd></div><div><dt>Da martedì a domenica</dt><dd>12:30–15:00<br>19:30–23:30</dd></div></dl></div>
-  <img src="foto/vicolo.webp" srcset="foto/vicolo-m.webp 800w, foto/vicolo.webp 1600w" sizes="(max-width: 760px) 100vw, 50vw" alt="Un vicolo dei Quartieri Spagnoli con i palazzi arancioni" width="1600" height="2400" loading="lazy">
+  <figure class="tenda"><img src="foto/vicolo.webp" srcset="foto/vicolo-m.webp 800w, foto/vicolo.webp 1600w" sizes="(max-width: 819px) 100vw, 50vw" alt="Un vicolo dei Quartieri Spagnoli con i palazzi arancioni" width="1600" height="2400" loading="lazy"></figure>
 </section>
 </main>
-<footer><p class="marchio">Controra</p><p>Sito dimostrativo: il ristorante, la sua storia, i prezzi e i recapiti sono inventati. Foto da <a href="https://www.pexels.com/">Pexels</a>, <a href="https://github.com/Ivandragon003/controra/blob/main/CREDITI.md">crediti</a>.</p></footer>
-<script type="module" src="js/main.js"></script>
+<footer><p>Sito dimostrativo: il ristorante, la sua storia, i prezzi e i recapiti sono inventati. Foto e video da <a href="https://www.pexels.com/">Pexels</a>, <a href="https://github.com/Ivandragon003/controra/blob/main/CREDITI.md">crediti</a>.</p></footer>
+<script defer src="vendor/gsap.min.js"></script><script defer src="vendor/ScrollTrigger.min.js"></script><script defer src="vendor/SplitText.min.js"></script><script defer src="vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js?v=5"></script>
+<script type="module" src="js/moto.js?v=5"></script>
 </body>
 </html>

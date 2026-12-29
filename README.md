@@ -6,4 +6,4 @@ Sito dimostrativo di una trattoria napoletana inventata: foto, menu, locale, pre
 npx serve .
 ```
 
-Testi, menu e prezzi: `index.html`. Foto: [CREDITI.md](CREDITI.md). Font Familjen Grotesk e Instrument Sans, licenza OFL.
+Testi, menu e prezzi: `index.html`. Foto: [CREDITI.md](CREDITI.md). Movimento: GSAP e Lenis (`js/moto.js`). Font Bodoni Moda e Instrument Sans, licenza OFL.
